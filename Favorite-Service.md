@@ -27,7 +27,7 @@
 | Input | Path Variable : ```favorite_id: int``` |
 | Output | ```boolean``` |
 
-## Database of favorites service
+## Database of favorite service
 Table Name: Favorite
 
 |    | Column name |   Datatype   |
