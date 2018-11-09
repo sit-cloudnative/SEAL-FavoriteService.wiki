@@ -28,7 +28,7 @@
 | Output | ```boolean``` |
 
 ## Database of favorites service
-Table Name: favorites
+Table Name: favorite
 
 |    | Column name |   Datatype   |
 |----|-------------|--------------|
